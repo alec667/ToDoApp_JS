@@ -23,12 +23,14 @@ h1 {
 }
 
 form {
-    margin: auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     max-width: 100%;
     width: 400px;
 }
 
 .input {
+    border: none;
+    color: #444;
     font-size: 2rem;
     padding: 1rem 2rem;
     display: block;
@@ -37,4 +39,18 @@ form {
 
 .input::placeholder {
     color: #b5b5b5;
+}
+
+.todos{
+    background-color: white;
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+
+.todos li{
+    border-top: 1px solid #e5e5e5;
+    cursor: pointer;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
 }
