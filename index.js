@@ -4,6 +4,10 @@ const todosListEl = document.getElementById("todos")
 
 formEl.addEventListener("submit", function (event) {
     event.preventDefault()
+    addTodo()
+})
+
+function addTodo() {
 
     const todoText = inputEl.value
 
@@ -15,10 +19,14 @@ formEl.addEventListener("submit", function (event) {
             todosEl.classList.toggle("completed")
         })
 
+        todosEl.addEventListener("contextmenu", function (eve) {
+            eve.preventDefault()
+            todosEl.remove()
+        })
+
         todosListEl.appendChild(todosEl)
 
 
-
-       inputEl.value=""
+        inputEl.value = ""
     }
-})
+}
